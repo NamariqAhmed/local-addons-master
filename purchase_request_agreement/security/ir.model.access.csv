@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_approval_product_supplier_line_user,approval.product.supplier.line user,model_approval_product_supplier_line,base.group_user,1,1,1,1
+access_purchase_agreement_user,purchase.agreement user,model_purchase_agreement,base.group_user,1,1,1,1
+access_purchase_agreement_line_user,purchase.agreement.line user,model_purchase_agreement_line,base.group_user,1,1,1,1
+access_purchase_agreement_manager,purchase.agreement manager,model_purchase_agreement,purchase.group_purchase_manager,1,1,1,1
+access_purchase_agreement_line_manager,purchase.agreement.line manager,model_purchase_agreement_line,purchase.group_purchase_manager,1,1,1,1

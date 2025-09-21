@@ -1,0 +1,18 @@
+<odoo>
+    <!-- مجموعة جديدة للمستخدمين العاديين -->
+    <record id="group_approval_user" model="res.groups">
+        <field name="name">Approval User</field>
+        <field name="category_id" ref="base.module_category_hidden"/>
+    </record>
+
+    <!-- صلاحيات CRUD على الموردين للمجموعة الجديدة -->
+    <record id="approval_product_supplier_line_access_user" model="ir.model.access">
+        <field name="name">approval.product.supplier.line access for Approval User</field>
+        <field name="model_id" ref="model_approval_product_supplier_line"/>
+        <field name="group_id" ref="group_approval_user"/>
+        <field name="perm_read" eval="1"/>
+        <field name="perm_write" eval="1"/>
+        <field name="perm_create" eval="1"/>
+        <field name="perm_unlink" eval="1"/>
+    </record>
+</odoo>
